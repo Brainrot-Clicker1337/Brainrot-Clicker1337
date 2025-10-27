@@ -1,0 +1,81 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Brainrot Clicker</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+    <div class="container">
+        <header>
+            <h1>Brainrot Clicker</h1>
+            <div class="stats">
+                <div class="stat">
+                    <span>Brainrot Points:</span>
+                    <span id="points">0</span>
+                </div>
+                <div class="stat">
+                    <span>Points Per Click:</span>
+                    <span id="points-per-click">1</span>
+                </div>
+                <div class="stat">
+                    <span>Points Per Second:</span>
+                    <span id="points-per-second">0</span>
+                </div>
+                <div class="stat">
+                    <span>Level:</span>
+                    <span id="level">1</span>
+                </div>
+            </div>
+        </header>
+
+        <main>
+            <div class="click-area">
+                <div id="brainrot" class="brainrot">
+                    <img src="https://dl-asset.cyberlink.com/web/prog/learning-center/html/46163/PDR19-YouTube-941-Italian_Brainrot/img/chimpanzini-bananini-italian-brainrot.jpg" alt="Brainrot" id="chimpanzini-bananini-italian-brainrot">
+                </div>
+                <div class="click-effect" id="click-effect"></div>
+            </div>
+
+            <div class="upgrades">
+                <div class="upgrade-category">
+                    <h2>Manual Upgrades</h2>
+                    <div class="upgrade-list" id="manual-upgrades">
+                        <!-- Manual upgrades will be generated here -->
+                    </div>
+                </div>
+
+                <div class="upgrade-category">
+                    <h2>Automatic Upgrades</h2>
+                    <div class="upgrade-list" id="auto-upgrades">
+                        <!-- Auto upgrades will be generated here -->
+                    </div>
+                </div>
+
+                <div class="upgrade-category">
+                    <h2>Prestige Upgrades</h2>
+                    <div class="upgrade-list" id="prestige-upgrades">
+                        <!-- Prestige upgrades will be generated here -->
+                    </div>
+                </div>
+            </div>
+        </main>
+
+        <div class="achievements">
+            <h2>Achievements</h2>
+            <div id="achievements-list" class="achievements-list">
+                <!-- Achievements will be generated here -->
+            </div>
+        </div>
+    </div>
+
+    <!-- Audio elements -->
+    <audio id="chimpanzini-bananini_UIisnEp" src="https://www.myinstants.com/en/instant/chimpanzini-bananini-87013/?utm_source=copy&utm_medium=share" preload="auto"></audio>
+    <audio id="upgrade-sound" src="sounds/upgrade.mp3" preload="auto"></audio>
+    <audio id="level-up-sound" src="sounds/level-up.mp3" preload="auto"></audio>
+    <audio id="achievement-sound" src="sounds/achievement.mp3" preload="auto"></audio>
+
+    <script src="script.js"></script>
+</body>
+</html>
